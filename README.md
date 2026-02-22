@@ -1,22 +1,55 @@
-# [!] Thiago Lavra
+# [!] Thiago Lavra  
 
 **Desenvolvedor** / **Especialista em Automação** / **Criador de Bots**  
-Foco em: *Automação de Processos*, *Bots Inteligentes* e *Backend*.
+
++5 anos construindo sistemas e automações.  
 
 ---
 
-## [+] Tecnologias
+## [+] Tecnologias  
 
-**Linguagens**  
-- `Node.js`, `Python`, `TypeScript`
+### Linguagens  
+`JavaScript` · `TypeScript` · `Python`  
 
-**Ferramentas**  
-- Discord.js, Express, Next.js
+### Runtime & Backend  
+`Node.js` · `Express` · `Fastify` · `FastAPI`  
 
-## [-] Contato
+### Automação & Bots  
+`Discord.js` · `Discord.py` · `Telegram Bot API` · `Web Scraping`  
 
-[![Website](https://img.shields.io/badge/Nexus_Studio-111111?style=flat&logo=vercel&logoColor=white)](https://nstudio.vercel.app/)
-[![Loja](https://img.shields.io/badge/SlayStore-111111?style=flat&logo=shopping-cart&logoColor=white)](https://bio.slaystore.shop/)
-[![WhatsApp](https://img.shields.io/badge/Contato-111111?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/553398771399)
+### Frontend & Build Tools  
+`React` · `Next.js` · `Vite`  
 
 ---
+
+## [-] Projetos  
+
+### SlayStore  
+Minha loja.  
+https://bio.slaystore.com.br/  
+
+---
+
+### Nuvem Games  
+Plataforma para comprar produtos e serviços gamer digitais.  
+https://nuvemgames.com.br/  
+
+---
+
+### Gaming Steam  
+Programa que adiciona jogos à sua biblioteca Steam.  
+https://www.gamingsteam.com/  
+
+---
+
+### ☁️ Nuvem Apps  
+> 🚧 Atualmente em desenvolvimento  
+> Plataforma focada em soluções modernas e automações inteligentes.  
+> Em breve disponível.  
+
+---
+
+## [-] Contato  
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-111111?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/553398771399)
+[![Guns.lol](https://img.shields.io/badge/Guns.lol-111111?style=flat&logo=firefox-browser&logoColor=white)](https://guns.lol/nash)  
