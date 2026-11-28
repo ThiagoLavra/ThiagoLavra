@@ -7,47 +7,82 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=818CF8&center=true&vCenter=true&width=435&lines=Software+Developer;Automation+Specialist;Bot+Developer;Building+digital+solutions."/>
 </p>
 
-<p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Anime Banner"/>
-</p>
-
 ---
 
 ## [+] Sobre mim
 
-Desenvolvedor com mais de 5 anos de experiência construindo sistemas, bots e automações.
-
-- Desenvolvimento de sistemas e APIs.
-- Automação de processos.
-- Criação de bots e integrações.
-- Desenvolvimento de produtos digitais.
-- Desenvolvimento de plataformas SaaS.
-
-`Code. Automate. Improve. Repeat.`
+<table>
+  <tr>
+    <td width="70%" valign="top">
+      <p>Desenvolvedor com mais de 5 anos de experiência construindo sistemas, bots e automações.</p>
+      <ul>
+        <li>Desenvolvimento de sistemas e APIs.</li>
+        <li>Automação de processos.</li>
+        <li>Criação de bots e integrações.</li>
+        <li>Desenvolvimento de produtos digitais.</li>
+        <li>Desenvolvimento de plataformas SaaS.</li>
+      </ul>
+      <code>Code. Automate. Improve. Repeat.</code>
+    </td>
+    <td width="30%" align="center" valign="middle">
+      <img src="assets/banner.gif" width="220" alt="Anime GIF"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## [+] Tecnologias
 
-**Linguagens**
+### Linguagens
 
-<img src="https://skillicons.dev/icons?i=js,ts,py&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=js,ts,py,html,css&theme=dark"/>
 
-**Runtime & Backend**
+`JavaScript` · `TypeScript` · `Python` · `HTML5` · `CSS3`
+
+### Runtime & Backend
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
 
-`Fastify` · `REST APIs`
+`Node.js` · `Express` · `Fastify` · `FastAPI`
 
-**Frontend & Build Tools**
+### Frontend & UI
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark"/>
 
-**Automação & Bots**
+`React` · `Next.js` · `Vite` · `Tailwind CSS`
 
-<img src="https://skillicons.dev/icons?i=discordjs&theme=dark"/>
+### Database & Cache
 
-`Discord.py` · `Telegram Bot API` · `Web Scraping`
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,sqlite&theme=dark"/>
+
+`MySQL` · `PostgreSQL` · `Redis` · `SQLite`
+
+### Automação & Bots
+
+<img src="https://skillicons.dev/icons?i=discordjs,py&theme=dark"/>
+
+`Discord.js` · `Discord.py` · `Telegram Bot API`
+
+`WhatsApp API` · `Web Scraping` · `Puppeteer`
+
+### APIs & Integrações
+
+`REST API` · `WebSocket` · `Webhooks`
+
+`Integrações de pagamentos` · `Autenticação`
+
+### Infraestrutura & Deploy
+
+<img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,vercel&theme=dark"/>
+
+`Linux` · `VPS` · `Nginx` · `Cloudflare` · `Vercel` · `PM2`
+
+### Ferramentas
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark"/>
+
+`Git` · `GitHub` · `VS Code` · `NPM`
 
 ---
 
@@ -99,11 +134,13 @@ Desenvolvedor com mais de 5 anos de experiência construindo sistemas, bots e au
 
 ## [+] Contribuições
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoLavra/ThiagoLavra/snake-output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThiagoLavra/ThiagoLavra/snake-output/snake.svg"/>
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/ThiagoLavra/ThiagoLavra/snake-output/snake.svg"/>
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThiagoLavra/ThiagoLavra/snake-output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThiagoLavra/ThiagoLavra/snake-output/snake.svg"/>
+    <img width="100%" alt="Snake animation" src="https://raw.githubusercontent.com/ThiagoLavra/ThiagoLavra/snake-output/snake.svg"/>
+  </picture>
+</div>
 
 ---
 
